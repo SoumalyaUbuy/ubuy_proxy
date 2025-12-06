@@ -1,0 +1,1497 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Automate Proxy</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Proxy</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Dec 6, 2025 09:01:23 am</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">org.testng.internal.TestResult</p>
+            <p class="text-sm">
+              <span>9:12:15 am</span> / <span>00:00:00:216</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">org.testng.internal.TestResult</h5>
+<span class='badge badge-success'>12.06.2025 9:12:15 am</span>
+<span class='badge badge-danger'>12.06.2025 9:12:15 am</span>
+<span class='badge badge-default'>00:00:00:216</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='/home/u-93/IdeaProjects/my_practice/screenshots/test_search_detail_speed_15_keywords_20251206091215.png' src="/home/u-93/IdeaProjects/my_practice/screenshots/test_search_detail_speed_15_keywords_20251206091215.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          <---- Aggregated test for the speed test of detail and search has started  ---->
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 1 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: sleeping bag for camping
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=sleeping+bag+for+camping
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoic2xlZXBpbmcgYmFnIGZvciBjYW1waW5nIiwibl9pZCI6IiIsInAiOiIxIiwiYiI6IiIsInVfZiI6IiIsInBfciI6IiIsInNfYnkiOiIiLCJpc19icmFuZF91cmwiOiIiLCJzX2lkIjoiNCIsImxhbmciOiIiLCJkIjoiZCIsImRjIjoiIiwiaXNfbHV4dXJ5IjoiIiwiZGV2aWNlX3R5cGUiOiJkZXNrdG9wIiwidGVzdGluZyI6IiIsInNob3d1cmwiOiIiLCJ0b2tlbiI6ImMyeGxaWEJwYm1kaVlXZG1iM0pqWVcxd2FXNW5NbnhoTVdObU9HSXpNelJsWVdNeVpqZGxNemM1WlRrNE4yRTRNekppT0RBME56TTBZak5oTjJJNU9UWmtaVEUwWlRRNVkySXhabUpqWVRWak1tRmxObVEyZkdNM1lqUXhNV0prWVdSbE1XRmlZamswWXpNeU1HTmlZVEV5WkdZNE1qUXdOamt4Wm1WbFkySXhZakk0TldFMU9EVXlaRGd6T0RrM1kySTFZek13TVRrPSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 21
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 4102.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/T8W39IVDC-derby-xxl-0-f-rated-military-sleeping-bag-13-f-extreme-extra-large-94x35-rectangular-for-big-tall-adults-waterproof-cold-weather-winter
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvVDhXMzlJVkRDLWRlcmJ5LXh4bC0wLWYtcmF0ZWQtbWlsaXRhcnktc2xlZXBpbmctYmFnLTEzLWYtZXh0cmVtZS1leHRyYS1sYXJnZS05NHgzNS1yZWN0YW5ndWxhci1mb3ItYmlnLXRhbGwtYWR1bHRzLXdhdGVycHJvb2YtY29sZC13ZWF0aGVyLXdpbnRlciIsImlkIjoiVDhXMzlJVkRDIiwic2t1IjoiQjBHMVpZVlZNWCIsInZfc2t1IjoiIiwicF9za3UiOiJCMEcxWllWVk1YIiwiY19pZCI6IiIsInNuYW1lIjoiVVMiLCJzYm5hbWUiOiJ1c3N0b3JlIiwiaXNfYWpheCI6ZmFsc2UsInBpZCI6IiIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0L1Q4VzM5SVZEQy1kZXJieS14eGwtMC1mLXJhdGVkLW1pbGl0YXJ5LXNsZWVwaW5nLWJhZy0xMy1mLWV4dHJlbWUtZXh0cmEtbGFyZ2UtOTR4MzUtcmVjdGFuZ3VsYXItZm9yLWJpZy10YWxsLWFkdWx0cy13YXRlcnByb29mLWNvbGQtd2VhdGhlci13aW50ZXIiLCJsbmciOiJlbiIsImRpciI6ImFsbHN0b3JlIiwiZm4iOiJmZXRjaCIsImQiOiJkIiwidG9rZW4iOiJkRGgzTXpscGRtUmpNbnhoTVdObU9HSXpNelJsWVdNeVpqZGxNemM1WlRrNE4yRTRNekppT0RBME56TTBZak5oTjJJNU9UWmtaVEUwWlRRNVkySXhabUpqWVRWak1tRmxObVEyZkdaaU1USmpOVEExTjJRM05EVmhNemt5WW1VME5tVXdNemd3WldVNE56bG1aREJtWVRKalpHRTRPV00yWTJJelpXVmpZbUUzTjJFMU5EbGlOV0ppWXpVPSIsImx2IjoidjQiLCJjdXN0b21lcl9pZCI6IiIsImNfdV9wX3NfaWQiOiIiLCJpc19vbmVfc2VhcmNoIjoiIiwiaXNfc2hvdyI6IiIsInNvdXJjZSI6IiIsImlzX3Nob3dfcXVlcnkiOiIiLCJpc19pcF9jb25kaXRpb24iOiIiLCJjdXIiOiJRQVIiLCJpc19kZWFsX2FjdGl2ZSI6IjEifQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 4581.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 2 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: multicolor ambient light strip
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=multicolor+ambient+light+strip
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoibXVsdGljb2xvciBhbWJpZW50IGxpZ2h0IHN0cmlwIiwibl9pZCI6IiIsInAiOiIxIiwiYiI6IiIsInVfZiI6IiIsInBfciI6IiIsInNfYnkiOiIiLCJpc19icmFuZF91cmwiOiIiLCJzX2lkIjoiNCIsImxhbmciOiIiLCJkIjoiZCIsImRjIjoiIiwiaXNfbHV4dXJ5IjoiIiwiZGV2aWNlX3R5cGUiOiJkZXNrdG9wIiwidGVzdGluZyI6IiIsInNob3d1cmwiOiIiLCJ0b2tlbiI6ImJYVnNkR2xqYjJ4dmNtRnRZbWxsYm5Sc2FXZG9kSE4wY21sd01ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmRFprT0dNMlpUVTVZelprTW1Jek1EQXpObUUwTkRBMU5qWTRNR0UwWldNell6TTFaV1pqTkRoak56QmlNR1ptTkRFMk1UZzRZelkzTm1NeVlqQTNZV1U9IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3661.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QRIY8WLY8-interior-car-strip-lights-dreamcolor-acrylic-car-decorative-lights-with-smart-app-control-multicolor-neon-internal-lighting-kit-music-diy-function?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUVJJWThXTFk4LWludGVyaW9yLWNhci1zdHJpcC1saWdodHMtZHJlYW1jb2xvci1hY3J5bGljLWNhci1kZWNvcmF0aXZlLWxpZ2h0cy13aXRoLXNtYXJ0LWFwcC1jb250cm9sLW11bHRpY29sb3ItbmVvbi1pbnRlcm5hbC1saWdodGluZy1raXQtbXVzaWMtZGl5LWZ1bmN0aW9uIiwiaWQiOiJRUklZOFdMWTgiLCJza3UiOiJCMEZHSEY2U0xKIiwidl9za3UiOiIiLCJwX3NrdSI6IkIwRkdIRjZTTEoiLCJjX2lkIjoiIiwic25hbWUiOiJVUyIsInNibmFtZSI6InVzc3RvcmUiLCJpc19hamF4IjpmYWxzZSwicGlkIjoiMTcyNjI4NDg1Iiwic2lkIjoiNCIsImNhbl91cmwiOiJodHRwczovL3d3dy51YnV5LnFhL2VuL3Byb2R1Y3QvUVJJWThXTFk4LWludGVyaW9yLWNhci1zdHJpcC1saWdodHMtZHJlYW1jb2xvci1hY3J5bGljLWNhci1kZWNvcmF0aXZlLWxpZ2h0cy13aXRoLXNtYXJ0LWFwcC1jb250cm9sLW11bHRpY29sb3ItbmVvbi1pbnRlcm5hbC1saWdodGluZy1raXQtbXVzaWMtZGl5LWZ1bmN0aW9uIiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiY1hKcGVUaDNiSGs0TW54aE1XTm1PR0l6TXpSbFlXTXlaamRsTXpjNVpUazROMkU0TXpKaU9EQTBOek0wWWpOaE4ySTVPVFprWlRFMFpUUTVZMkl4Wm1KallUVmpNbUZsTm1RMmZETmlNMlJqTUdNelpXUTBaR1ZpWlRKaU56UTVZamRoTm1NMFpEazJaV1JpWXpsalptUTFNVGhoT1dVeVpqTmxaV013WmpsbFl6VXdNall5T0RNeU9EUT0iLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiaXNfb25lX3NlYXJjaCI6IiIsImlzX3Nob3ciOiIiLCJzb3VyY2UiOiIiLCJpc19zaG93X3F1ZXJ5IjoiIiwiaXNfaXBfY29uZGl0aW9uIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 4778.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 3 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: portable air cooler
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=portable+air+cooler
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoicG9ydGFibGUgYWlyIGNvb2xlciIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJjRzl5ZEdGaWJHVmhhWEpqYjI5c1pYSXlmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4WlRnMVpETmtaakUwWlRNd1pqazVOR1F3TldaaE16Y3pOR05sTnpJNVl6a3dPVGMyWm1aaU9EWm1aV014WmpnNE9HWXlNbUk0TWpZeVpqQmpNek14TWc9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 16
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 2931.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QPI9IIS5A-coolech-windowless-air-conditioner-w-4-modes-3-speeds-waterless-alert-2-4-gal-tank-for-20h-cooling-12h-timer-20ft-remo
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUVBJOUlJUzVBLWNvb2xlY2gtd2luZG93bGVzcy1haXItY29uZGl0aW9uZXItdy00LW1vZGVzLTMtc3BlZWRzLXdhdGVybGVzcy1hbGVydC0yLTQtZ2FsLXRhbmstZm9yLTIwaC1jb29saW5nLTEyaC10aW1lci0yMGZ0LXJlbW8iLCJpZCI6IlFQSTlJSVM1QSIsInNrdSI6IkIwRkpETDVDTFkiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBGSkRMNUNMWSIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiIxNzYzODQyMDMiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9RUEk5SUlTNUEtY29vbGVjaC13aW5kb3dsZXNzLWFpci1jb25kaXRpb25lci13LTQtbW9kZXMtMy1zcGVlZHMtd2F0ZXJsZXNzLWFsZXJ0LTItNC1nYWwtdGFuay1mb3ItMjBoLWNvb2xpbmctMTJoLXRpbWVyLTIwZnQtcmVtbyIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6ImNYQnBPV2xwY3pWaE1ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmR1JpWXpZME5EQmtPRE5pTVRJd1pURTROMll3TW1NMk9HRmxaRGN4TnpVek1UVTFaR0ZoT1RSbU5USXpNVGMxWW1Sak5tRXdaV0ppTlRRME1qWXhaVE09IiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 1738.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 4 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: vacuum sealed storage bags
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=vacuum+sealed+storage+bags
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoidmFjdXVtIHNlYWxlZCBzdG9yYWdlIGJhZ3MiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiZG1GamRYVnRjMlZoYkdWa2MzUnZjbUZuWldKaFozTXlmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4TVRRelptUTNOR1F4WVdZMFlUazFPVGxtTVRsaE1XRmtZVGRqTnpBelkyRmpOelE0TVdFMVpUaGpabVE0TnpBM04yTmhZekZqTW1GaFltWmtZbUZpTlE9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 5501.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/4MD206176-6-space-saver-vacuum-storage-bags-vacuum-sealed-storage-bags-2-jumbo-2-large-2-medium-with-hand-pump-vacuum-seal-bags-for-clothing
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvNE1EMjA2MTc2LTYtc3BhY2Utc2F2ZXItdmFjdXVtLXN0b3JhZ2UtYmFncy12YWN1dW0tc2VhbGVkLXN0b3JhZ2UtYmFncy0yLWp1bWJvLTItbGFyZ2UtMi1tZWRpdW0td2l0aC1oYW5kLXB1bXAtdmFjdXVtLXNlYWwtYmFncy1mb3ItY2xvdGhpbmciLCJpZCI6IjRNRDIwNjE3NiIsInNrdSI6IkIwOU1RWkg1UjUiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjA5TVFaSDVSNSIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiI0ODgzOTYzNyIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0LzRNRDIwNjE3Ni02LXNwYWNlLXNhdmVyLXZhY3V1bS1zdG9yYWdlLWJhZ3MtdmFjdXVtLXNlYWxlZC1zdG9yYWdlLWJhZ3MtMi1qdW1iby0yLWxhcmdlLTItbWVkaXVtLXdpdGgtaGFuZC1wdW1wLXZhY3V1bS1zZWFsLWJhZ3MtZm9yLWNsb3RoaW5nIiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiTkcxa01qQTJNVGMyTW54aE1XTm1PR0l6TXpSbFlXTXlaamRsTXpjNVpUazROMkU0TXpKaU9EQTBOek0wWWpOaE4ySTVPVFprWlRFMFpUUTVZMkl4Wm1KallUVmpNbUZsTm1RMmZEVTVOelExT1RJMU1EUmxNRE5qWkRrNE9XWTROamxsTURGaFpUazBNRE01WkdJMU5qaGtPR0V5TXpBek4yWmhPRFJsTlRBeE9USXlZVEZtTnpSbE4yWT0iLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiaXNfb25lX3NlYXJjaCI6IiIsImlzX3Nob3ciOiIiLCJzb3VyY2UiOiIiLCJpc19zaG93X3F1ZXJ5IjoiIiwiaXNfaXBfY29uZGl0aW9uIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 4146.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 5 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: remote control stunt car
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=remote+control+stunt+car
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoicmVtb3RlIGNvbnRyb2wgc3R1bnQgY2FyIiwibl9pZCI6IiIsInAiOiIxIiwiYiI6IiIsInVfZiI6IiIsInBfciI6IiIsInNfYnkiOiIiLCJpc19icmFuZF91cmwiOiIiLCJzX2lkIjoiNCIsImxhbmciOiIiLCJkIjoiZCIsImRjIjoiIiwiaXNfbHV4dXJ5IjoiIiwiZGV2aWNlX3R5cGUiOiJkZXNrdG9wIiwidGVzdGluZyI6IiIsInNob3d1cmwiOiIiLCJ0b2tlbiI6ImNtVnRiM1JsWTI5dWRISnZiSE4wZFc1MFkyRnlNbnhoTVdObU9HSXpNelJsWVdNeVpqZGxNemM1WlRrNE4yRTRNekppT0RBME56TTBZak5oTjJJNU9UWmtaVEUwWlRRNVkySXhabUpqWVRWak1tRmxObVEyZkRoaE5qQXdOVFJsWVRreU1UTXdPVEZrWW1Sa09USm1NekkzWlRrd01ETmxNbUl6WTJNek56QTVOR1V6WmpKa01UaGxZakUxT0dOaVkyRXdOMkZpTkdJPSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 55
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3531.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QP6CUW6WO-remote-control-car-2-4ghz-8wd-rc-stunt-car-with-automatic-demonstration-360-spins-music-and-led-lights-remote-control-cars-for-boys-4-5-6-7-8-12?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUVA2Q1VXNldPLXJlbW90ZS1jb250cm9sLWNhci0yLTRnaHotOHdkLXN0dW50LXJjLWNhcnMtd2l0aC1hdXRvLWRlbW8tMzYwLXJvdGF0aW9uLW11c2ljLWFuZC1sZWQtbGlnaHQtcmVtb3RlLWNvbnRyb2wtY2FyLWZvci1ib3lzLWFnZS00LTUtNi03LTgtMTIiLCJpZCI6IlFQNkNVVzZXTyIsInNrdSI6IkIwRkNRWVlXN0YiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBGQ1FZWVc3RiIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiIxNjA5NDk0MDkiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9RUDZDVVc2V08tcmVtb3RlLWNvbnRyb2wtY2FyLTItNGdoei04d2Qtc3R1bnQtcmMtY2Fycy13aXRoLWF1dG8tZGVtby0zNjAtcm90YXRpb24tbXVzaWMtYW5kLWxlZC1saWdodC1yZW1vdGUtY29udHJvbC1jYXItZm9yLWJveXMtYWdlLTQtNS02LTctOC0xMiIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6ImNYQTJZM1YzTm5kdk1ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmRGd5TkdJNVpqZG1NVFExTTJZMU56UTFOalF3WkdRME9EQmpPRFpsTnpBeU9UVmpOVGhsT1dVd09UUTNOek5qTkdSaU5qRmpaR0UxTTJVeE9UUXhaalU9IiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 4800.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 6 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: compact personal blender
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=compact+personal+blender
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiY29tcGFjdCBwZXJzb25hbCBibGVuZGVyIiwibl9pZCI6IiIsInAiOiIxIiwiYiI6IiIsInVfZiI6IiIsInBfciI6IiIsInNfYnkiOiIiLCJpc19icmFuZF91cmwiOiIiLCJzX2lkIjoiNCIsImxhbmciOiIiLCJkIjoiZCIsImRjIjoiIiwiaXNfbHV4dXJ5IjoiIiwiZGV2aWNlX3R5cGUiOiJkZXNrdG9wIiwidGVzdGluZyI6IiIsInNob3d1cmwiOiIiLCJ0b2tlbiI6IlkyOXRjR0ZqZEhCbGNuTnZibUZzWW14bGJtUmxjako4WVRGalpqaGlNek0wWldGak1tWTNaVE0zT1dVNU9EZGhPRE15WWpnd05EY3pOR0l6WVRkaU9UazJaR1V4TkdVME9XTmlNV1ppWTJFMVl6SmhaVFprTm53eU5qaG1PR1UwWVRBM09UWmhZalppTkdRMVpEQmhOMlF4TVRVd01HUmlPV1kxWTJFNU9UTTNZbVZtT1RFMk9HVmhOREJpWVRnMFlXWTJNVFEyWVRReCIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 21
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 2520.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QOL6PRWIK-flex-portable-blender-nbpb50200-gunmetal?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUU9MNlBSV0lLLWZsZXgtcG9ydGFibGUtYmxlbmRlci1uYnBiNTAyMDAtZ3VubWV0YWwiLCJpZCI6IlFPTDZQUldJSyIsInNrdSI6IkIwRktSVzJNQksiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBGS1JXMk1CSyIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiIxNTc2OTI1MDYiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9RT0w2UFJXSUstZmxleC1wb3J0YWJsZS1ibGVuZGVyLW5icGI1MDIwMC1ndW5tZXRhbCIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6ImNXOXNObkJ5ZDJsck1ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmRGxpWXpJME1EaGpOREJtWlRnME1XSTBPVEE0TWpOaE5EWTRNRFkyTkdNME9UUTVObVF6T0RKak1qUTBPVFkwTUdaaU56Y3hZelEzTjJObE1UTXhOMlU9IiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 1193.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 7 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: quick dry bath mat
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=quick+dry+bath+mat
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoicXVpY2sgZHJ5IGJhdGggbWF0Iiwibl9pZCI6IiIsInAiOiIxIiwiYiI6IiIsInVfZiI6IiIsInBfciI6IiIsInNfYnkiOiIiLCJpc19icmFuZF91cmwiOiIiLCJzX2lkIjoiNCIsImxhbmciOiIiLCJkIjoiZCIsImRjIjoiIiwiaXNfbHV4dXJ5IjoiIiwiZGV2aWNlX3R5cGUiOiJkZXNrdG9wIiwidGVzdGluZyI6IiIsInNob3d1cmwiOiIiLCJ0b2tlbiI6ImNYVnBZMnRrY25saVlYUm9iV0YwTW54aE1XTm1PR0l6TXpSbFlXTXlaamRsTXpjNVpUazROMkU0TXpKaU9EQTBOek0wWWpOaE4ySTVPVFprWlRFMFpUUTVZMkl4Wm1KallUVmpNbUZsTm1RMmZHTmlOemc1T1dVME9HUmtPRE0xTlRobFl6RXhNVEZoTVRNd1lqYzVaVFkwTVRFMFlURmhNemM1WWpJek1XTm1aVGMyT0RVMllqaGtOMkl6TlRVMU5UZz0iLCJjdXJyZW50X3VybCI6IiIsInJlZiI6IiIsImNhdF9uYW1lIjoiIiwiZGVidWdfc2VhcmNoIjp0cnVlfQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 6621.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QJ7PHM-gorilla-grip-original-luxury-chenille-bathroom-rug-mat-30x20-extra-soft-and-absorbent-shaggy-rugs-machine-wash-dry-perfect-plush-carpet-mats-for-tub-s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUUo3UEhNLWdvcmlsbGEtZ3JpcC1vcmlnaW5hbC1sdXh1cnktY2hlbmlsbGUtYmF0aHJvb20tcnVnLW1hdC0zMHgyMC1leHRyYS1zb2Z0LWFuZC1hYnNvcmJlbnQtc2hhZ2d5LXJ1Z3MtbWFjaGluZS13YXNoLWRyeS1wZXJmZWN0LXBsdXNoLWNhcnBldC1tYXRzLWZvci10dWItcyIsImlkIjoiUUo3UEhNIiwic2t1IjoiQjA2WllUUEpCUCIsInZfc2t1IjoiIiwicF9za3UiOiJCMDZaWVRQSkJQIiwiY19pZCI6IiIsInNuYW1lIjoiVVMiLCJzYm5hbWUiOiJ1c3N0b3JlIiwiaXNfYWpheCI6ZmFsc2UsInBpZCI6IjE1ODYwNTAwIiwic2lkIjoiNCIsImNhbl91cmwiOiJodHRwczovL3d3dy51YnV5LnFhL2VuL3Byb2R1Y3QvUUo3UEhNLWdvcmlsbGEtZ3JpcC1vcmlnaW5hbC1sdXh1cnktY2hlbmlsbGUtYmF0aHJvb20tcnVnLW1hdC0zMHgyMC1leHRyYS1zb2Z0LWFuZC1hYnNvcmJlbnQtc2hhZ2d5LXJ1Z3MtbWFjaGluZS13YXNoLWRyeS1wZXJmZWN0LXBsdXNoLWNhcnBldC1tYXRzLWZvci10dWItcyIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6ImNXbzNjR2h0TW54aE1XTm1PR0l6TXpSbFlXTXlaamRsTXpjNVpUazROMkU0TXpKaU9EQTBOek0wWWpOaE4ySTVPVFprWlRFMFpUUTVZMkl4Wm1KallUVmpNbUZsTm1RMmZEUTFNVGd6TURjMU5qTTJNekF4T1dOalptVmlabVUwT0RZd1lqSmpNVE0yTlRjNFlXUmlZV0kxTldRME9UTm1ZelE0WTJVMk1URmxOemxrWXpFeVpUUT0iLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiaXNfb25lX3NlYXJjaCI6IiIsImlzX3Nob3ciOiIiLCJzb3VyY2UiOiIiLCJpc19zaG93X3F1ZXJ5IjoiIiwiaXNfaXBfY29uZGl0aW9uIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 5854.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 8 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: large woven laundry basket
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=large+woven+laundry+basket
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoibGFyZ2Ugd292ZW4gbGF1bmRyeSBiYXNrZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYkdGeVoyVjNiM1psYm14aGRXNWtjbmxpWVhOclpYUXlmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4TVRrME9XUXdOMkpqTmpjM09HTXpaamM1WVRkbFpESmpZamM1TnpCa01XVmtPVGhqWldSbVpHSmhNRFkxTjJaaVpqYzNNVGhtT0RCa01tVmpNRFF5Tnc9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3857.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/JOLS3LJDC-laundry-basket-woven-cotton-rope-laundry-hamper-60l-versatile-storage-for-dirty-clothes-baby-toys-and-blankets-in-bathroom-nursery-and-living-room?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUTZWWDJJNEM4LWxhdW5kcnktYmFza2V0LXdvdmVuLWNvdHRvbi1yb3BlLWxhdW5kcnktaGFtcGVyLXNvcnRlcnMtNDBsLXZlcnNhdGlsZS1zdG9yYWdlLWZvci1kaXJ0eS1jbG90aGVzLWJhYnktdG95cy1hbmQtYmxhbmtldHMtaW4tYmF0aHJvb20tbnVyc2VyeS1hbmQtbGl2aW5nIiwiaWQiOiJKT0xTM0xKREMiLCJza3UiOiJCMENaUTlCNkZLIiwidl9za3UiOiIiLCJwX3NrdSI6IkIwQ1pROUI2RksiLCJjX2lkIjoiIiwic25hbWUiOiJVUyIsInNibmFtZSI6InVzc3RvcmUiLCJpc19hamF4IjpmYWxzZSwicGlkIjoiOTU4NTI5MTkiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9RNlZYMkk0QzgtbGF1bmRyeS1iYXNrZXQtd292ZW4tY290dG9uLXJvcGUtbGF1bmRyeS1oYW1wZXItc29ydGVycy00MGwtdmVyc2F0aWxlLXN0b3JhZ2UtZm9yLWRpcnR5LWNsb3RoZXMtYmFieS10b3lzLWFuZC1ibGFua2V0cy1pbi1iYXRocm9vbS1udXJzZXJ5LWFuZC1saXZpbmciLCJsbmciOiJlbiIsImRpciI6ImFsbHN0b3JlIiwiZm4iOiJmZXRjaCIsImQiOiJkIiwidG9rZW4iOiJhbTlzY3pOc2FtUmpNbnhoTVdObU9HSXpNelJsWVdNeVpqZGxNemM1WlRrNE4yRTRNekppT0RBME56TTBZak5oTjJJNU9UWmtaVEUwWlRRNVkySXhabUpqWVRWak1tRmxObVEyZkdGbE9UVXlOakk0WW1NMk16azFPVFl3TVdReU5UYzBaV000TVdOa1pqQTROMlZsT1dNMFpESmtOamt6TUdSa1pEZzJObUU1TXpabFptSTNOREJsTnpVPSIsImx2IjoidjQiLCJjdXN0b21lcl9pZCI6IiIsImNfdV9wX3NfaWQiOiIiLCJpc19vbmVfc2VhcmNoIjoiIiwiaXNfc2hvdyI6IiIsInNvdXJjZSI6IiIsImlzX3Nob3dfcXVlcnkiOiIiLCJpc19pcF9jb25kaXRpb24iOiIiLCJjdXIiOiJRQVIiLCJpc19kZWFsX2FjdGl2ZSI6IjEifQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 3783.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 9 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: baby safety cabinet locks
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=baby+safety+cabinet+locks
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiYmFieSBzYWZldHkgY2FiaW5ldCBsb2NrcyIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJZbUZpZVhOaFptVjBlV05oWW1sdVpYUnNiMk5yY3pKOFlURmpaamhpTXpNMFpXRmpNbVkzWlRNM09XVTVPRGRoT0RNeVlqZ3dORGN6TkdJellUZGlPVGsyWkdVeE5HVTBPV05pTVdaaVkyRTFZekpoWlRaa05ueG1OV1F3TmpZek5UQmtabVF4WmprMlpqZ3paV015WWpRMk1UUTFNRFF3WW1VMk5HWTNOMkpoWVRoa1lUZGpaVEEwTWpObU1qWmxOV016TXpreE9UWTMiLCJjdXJyZW50X3VybCI6IiIsInJlZiI6IiIsImNhdF9uYW1lIjoiIiwiZGVidWdfc2VhcmNoIjp0cnVlfQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 4272.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/4Z910GQ-safety-1st-adhesive-cabinet-latch-12-piece-one-size?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvMVBKQ1FSUThHLXNhZmV0eS0xc3QtYWRoZXNpdmUtY2FiaW5ldC00LXBpZWNlLWxhdGNoLWZvci1jaGlsZHByb29maW5nLXdoaXRlLW9uZS1zaXplIiwiaWQiOiI0WjkxMEdRIiwic2t1IjoiQjA3U1ZRWUo1WCIsInZfc2t1IjoiIiwicF9za3UiOiJCMDdTVlFZSjVYIiwiY19pZCI6IiIsInNuYW1lIjoiVVMiLCJzYm5hbWUiOiJ1c3N0b3JlIiwiaXNfYWpheCI6ZmFsc2UsInBpZCI6IjIyNzkxMTA1Iiwic2lkIjoiNCIsImNhbl91cmwiOiJodHRwczovL3d3dy51YnV5LnFhL2VuL3Byb2R1Y3QvMVBKQ1FSUThHLXNhZmV0eS0xc3QtYWRoZXNpdmUtY2FiaW5ldC00LXBpZWNlLWxhdGNoLWZvci1jaGlsZHByb29maW5nLXdoaXRlLW9uZS1zaXplIiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiTkhvNU1UQm5jVEo4WVRGalpqaGlNek0wWldGak1tWTNaVE0zT1dVNU9EZGhPRE15WWpnd05EY3pOR0l6WVRkaU9UazJaR1V4TkdVME9XTmlNV1ppWTJFMVl6SmhaVFprTm54aFpUTTFZMlprTmpjMVkyRTBOekl3T0dGaU5EZzBPRFZrTm1NMFpqbGhZekkwWkRnellXSTJZell3TnprellqVmxPVGd6WXpNek1tRXhaR0ZtTmpJeiIsImx2IjoidjQiLCJjdXN0b21lcl9pZCI6IiIsImNfdV9wX3NfaWQiOiIiLCJpc19vbmVfc2VhcmNoIjoiIiwiaXNfc2hvdyI6IiIsInNvdXJjZSI6IiIsImlzX3Nob3dfcXVlcnkiOiIiLCJpc19pcF9jb25kaXRpb24iOiIiLCJjdXIiOiJRQVIiLCJpc19kZWFsX2FjdGl2ZSI6IjEifQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 4148.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 10 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: large woven laundry basket
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=large+woven+laundry+basket
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoibGFyZ2Ugd292ZW4gbGF1bmRyeSBiYXNrZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYkdGeVoyVjNiM1psYm14aGRXNWtjbmxpWVhOclpYUXlmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4TVRrME9XUXdOMkpqTmpjM09HTXpaamM1WVRkbFpESmpZamM1TnpCa01XVmtPVGhqWldSbVpHSmhNRFkxTjJaaVpqYzNNVGhtT0RCa01tVmpNRFF5Tnc9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 79.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/N42L42QVG-laundry-hamper-72l-large-blanket-basket-storage-basket-blanket-basket-living-room-towel-baskets-for-bathroom-nursery-laundry-basket-with-leather
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvTjQyTDQyUVZHLWxhdW5kcnktaGFtcGVyLTcybC1sYXJnZS1ibGFua2V0LWJhc2tldC1zdG9yYWdlLWJhc2tldC1ibGFua2V0LWJhc2tldC1saXZpbmctcm9vbS10b3dlbC1iYXNrZXRzLWZvci1iYXRocm9vbS1udXJzZXJ5LWxhdW5kcnktYmFza2V0LXdpdGgtbGVhdGhlciIsImlkIjoiTjQyTDQyUVZHIiwic2t1IjoiQjBEUEw3WTZUTSIsInZfc2t1IjoiIiwicF9za3UiOiJCMERQTDdZNlRNIiwiY19pZCI6IiIsInNuYW1lIjoiVVMiLCJzYm5hbWUiOiJ1c3N0b3JlIiwiaXNfYWpheCI6ZmFsc2UsInBpZCI6IjExMDA1MDE0NiIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0L040Mkw0MlFWRy1sYXVuZHJ5LWhhbXBlci03MmwtbGFyZ2UtYmxhbmtldC1iYXNrZXQtc3RvcmFnZS1iYXNrZXQtYmxhbmtldC1iYXNrZXQtbGl2aW5nLXJvb20tdG93ZWwtYmFza2V0cy1mb3ItYmF0aHJvb20tbnVyc2VyeS1sYXVuZHJ5LWJhc2tldC13aXRoLWxlYXRoZXIiLCJsbmciOiJlbiIsImRpciI6ImFsbHN0b3JlIiwiZm4iOiJmZXRjaCIsImQiOiJkIiwidG9rZW4iOiJialF5YkRReWNYWm5NbnhoTVdObU9HSXpNelJsWVdNeVpqZGxNemM1WlRrNE4yRTRNekppT0RBME56TTBZak5oTjJJNU9UWmtaVEUwWlRRNVkySXhabUpqWVRWak1tRmxObVEyZkRVNU5ERTRZVEl3WlRRd1pqSXpaR1JsWVRVd056STNaalJpTXpObE9HTmtNREEwTkRRMVltUmtNbVUzWlRFMk56WXhaV0ptTnpWbE5tWm1PRFZqT0dNPSIsImx2IjoidjQiLCJjdXN0b21lcl9pZCI6IiIsImNfdV9wX3NfaWQiOiIiLCJpc19vbmVfc2VhcmNoIjoiIiwiaXNfc2hvdyI6IiIsInNvdXJjZSI6IiIsImlzX3Nob3dfcXVlcnkiOiIiLCJpc19pcF9jb25kaXRpb24iOiIiLCJjdXIiOiJRQVIiLCJpc19kZWFsX2FjdGl2ZSI6IjEifQ%3D%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 3366.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 11 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: men's stainless steel watch
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=men%27s+stainless+steel+watch
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoibWVucyBzdGFpbmxlc3Mgc3RlZWwgd2F0Y2giLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYldWdWMzTjBZV2x1YkdWemMzTjBaV1ZzZDJGMFkyZ3lmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4T1RCall6SmlaV05sWkRFMk1HRXhZemszWldZME9UQm1aRFk1T0dFNE9EbG1NVEk0WldSbE1qYzBaVEk0TVdVNVpqVmlOMkZsWVdFNU1qUXdNRFEyTmc9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 52
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3183.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/2K530VC-neutra-chronograph-stainless-steel-watch-fs5792?UTM=LTD
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUUJSSzdFSzY2LWZvc3NpbC1tZW4tcy1uZXV0cmEtcXVhcnR6LXN0YWlubGVzcy1zdGVlbC1hbmQtbGVhdGhlci1jaHJvbm9ncmFwaC13YXRjaCIsImlkIjoiMks1MzBWQyIsInNrdSI6IkIwOFFWQ1BEVlQiLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjA4UVZDUERWVCIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiI4NDUzNTY4NCIsInNpZCI6IjQiLCJjYW5fdXJsIjoiaHR0cHM6Ly93d3cudWJ1eS5xYS9lbi9wcm9kdWN0L1FCUks3RUs2Ni1mb3NzaWwtbWVuLXMtbmV1dHJhLXF1YXJ0ei1zdGFpbmxlc3Mtc3RlZWwtYW5kLWxlYXRoZXItY2hyb25vZ3JhcGgtd2F0Y2giLCJsbmciOiJlbiIsImRpciI6ImFsbHN0b3JlIiwiZm4iOiJmZXRjaCIsImQiOiJkIiwidG9rZW4iOiJNbXMxTXpCMll6SjhZVEZqWmpoaU16TTBaV0ZqTW1ZM1pUTTNPV1U1T0RkaE9ETXlZamd3TkRjek5HSXpZVGRpT1RrMlpHVXhOR1UwT1dOaU1XWmlZMkUxWXpKaFpUWmtObnd5TmpBd05HTmhPRE13TW1Fd01UTmhOamczWVdFd1pqVmhOVEV5TmpnMU5XUm1PV0ptTWpBMFl6UXdNREV4TTJObU1URTJaV0U1TWpBMU5qVTFaREUyIiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 1429.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 12 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: 8k hdmi certified cable
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=8k+hdmi+certified+cable
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiOGsgaGRtaSBjZXJ0aWZpZWQgY2FibGUiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiT0d0b1pHMXBZMlZ5ZEdsbWFXVmtZMkZpYkdVeWZHRXhZMlk0WWpNek5HVmhZekptTjJVek56bGxPVGczWVRnek1tSTRNRFEzTXpSaU0yRTNZams1Tm1SbE1UUmxORGxqWWpGbVltTmhOV015WVdVMlpEWjhZV0ZoT1RNeFl6QXlOMlk0WVdGaVpUVTNOak5oWkRaa05URmlOemN5TUdZME0yVTJZMlZrTTJGa1pEbGtOVGcyT0dJNE56VXhNVGt5T1RVM01XSTBZdz09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 19
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 2598.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/BZA4EDS-anker-8k-60hz-hdmi-cable-ultra-high-speed-4k-120hz-48gbps-6-6-ft-ultra-hd-hdmi-to-hdmi-cord-support-dynamic-hdr-earc-dolby-atmos-compatible-with-plays
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvQlpBNEVEUy1hbmtlci04ay02MGh6LWhkbWktY2FibGUtdWx0cmEtaGlnaC1zcGVlZC00ay0xMjBoei00OGdicHMtNi02LWZ0LXVsdHJhLWhkLWhkbWktdG8taGRtaS1jb3JkLXN1cHBvcnQtZHluYW1pYy1oZHItZWFyYy1kb2xieS1hdG1vcy1jb21wYXRpYmxlLXdpdGgtcGxheXMiLCJpZCI6IkJaQTRFRFMiLCJza3UiOiJCMDhNWllRNDNTIiwidl9za3UiOiIiLCJwX3NrdSI6IkIwOE1aWVE0M1MiLCJjX2lkIjoiIiwic25hbWUiOiJVUyIsInNibmFtZSI6InVzc3RvcmUiLCJpc19hamF4IjpmYWxzZSwicGlkIjoiMzEwMTg2ODAiLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9CWkE0RURTLWFua2VyLThrLTYwaHotaGRtaS1jYWJsZS11bHRyYS1oaWdoLXNwZWVkLTRrLTEyMGh6LTQ4Z2Jwcy02LTYtZnQtdWx0cmEtaGQtaGRtaS10by1oZG1pLWNvcmQtc3VwcG9ydC1keW5hbWljLWhkci1lYXJjLWRvbGJ5LWF0bW9zLWNvbXBhdGlibGUtd2l0aC1wbGF5cyIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6IllucGhOR1ZrY3pKOFlURmpaamhpTXpNMFpXRmpNbVkzWlRNM09XVTVPRGRoT0RNeVlqZ3dORGN6TkdJellUZGlPVGsyWkdVeE5HVTBPV05pTVdaaVkyRTFZekpoWlRaa05udzBOV1l5TmprNE16QTVPVEkxWWpCa05qTTBPRFppTmpFMk9UZ3dPVEkwT1RkalpqTXdZbUl5TlRGak1EWmpaR1kyTmpFelpqZ3lZMkZrWmpNeVpEUm0iLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiaXNfb25lX3NlYXJjaCI6IiIsImlzX3Nob3ciOiIiLCJzb3VyY2UiOiIiLCJpc19zaG93X3F1ZXJ5IjoiIiwiaXNfaXBfY29uZGl0aW9uIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 1198.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 13 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: smart home security camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=smart+home+security+camera
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoic21hcnQgaG9tZSBzZWN1cml0eSBjYW1lcmEiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiYzIxaGNuUm9iMjFsYzJWamRYSnBkSGxqWVcxbGNtRXlmR0V4WTJZNFlqTXpOR1ZoWXpKbU4yVXpOemxsT1RnM1lUZ3pNbUk0TURRM016UmlNMkUzWWprNU5tUmxNVFJsTkRsallqRm1ZbU5oTldNeVlXVTJaRFo4WlRnM1pHVTROamN6WlRBNU9UaGxOekZpWkRnMk1qZzVOR0kyTWpSaE1UUTRNakk1TkRZME9XUTRPR0ZqTVRNeU1EWTJPRFJqT1RJM01HTTVPV1F4TkE9PSIsImN1cnJlbnRfdXJsIjoiIiwicmVmIjoiIiwiY2F0X25hbWUiOiIiLCJkZWJ1Z19zZWFyY2giOnRydWV9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 7
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 2968.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QCOFJPTF6-blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-day-and-infrared-night-live-view-two-way-talk-sync-module-core
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUUNPRkpQVEY2LWJsaW5rLW91dGRvb3ItNC13aXJlbGVzcy1zbWFydC1zZWN1cml0eS1jYW1lcmEtdHdvLXllYXItYmF0dGVyeS1saWZlLTEwODBwLWhkLWRheS1hbmQtaW5mcmFyZWQtbmlnaHQtbGl2ZS12aWV3LXR3by13YXktdGFsay1zeW5jLW1vZHVsZS1jb3JlIiwiaWQiOiJRQ09GSlBURjYiLCJza3UiOiJCMERITFRDWVdIIiwidl9za3UiOiIiLCJwX3NrdSI6IkIwREhMVENZV0giLCJjX2lkIjoiIiwic25hbWUiOiJVUyIsInNibmFtZSI6InVzc3RvcmUiLCJpc19hamF4IjpmYWxzZSwicGlkIjoiMTQxODUyNTk1Iiwic2lkIjoiNCIsImNhbl91cmwiOiJodHRwczovL3d3dy51YnV5LnFhL2VuL3Byb2R1Y3QvUUNPRkpQVEY2LWJsaW5rLW91dGRvb3ItNC13aXJlbGVzcy1zbWFydC1zZWN1cml0eS1jYW1lcmEtdHdvLXllYXItYmF0dGVyeS1saWZlLTEwODBwLWhkLWRheS1hbmQtaW5mcmFyZWQtbmlnaHQtbGl2ZS12aWV3LXR3by13YXktdGFsay1zeW5jLW1vZHVsZS1jb3JlIiwibG5nIjoiZW4iLCJkaXIiOiJhbGxzdG9yZSIsImZuIjoiZmV0Y2giLCJkIjoiZCIsInRva2VuIjoiY1dOdlptcHdkR1kyTW54aE1XTm1PR0l6TXpSbFlXTXlaamRsTXpjNVpUazROMkU0TXpKaU9EQTBOek0wWWpOaE4ySTVPVFprWlRFMFpUUTVZMkl4Wm1KallUVmpNbUZsTm1RMmZHSTROemhqTmpNME5tSTRaamxsWVRjeU5qWXhZMk5sTmpsbFpHSmhZMlJrWWpBMVpXRTNORFJsTldVeU5UWm1PV05pTVRZNU1EYzBaamRpWkdFNFlqQT0iLCJsdiI6InY0IiwiY3VzdG9tZXJfaWQiOiIiLCJjX3VfcF9zX2lkIjoiIiwiaXNfb25lX3NlYXJjaCI6IiIsImlzX3Nob3ciOiIiLCJzb3VyY2UiOiIiLCJpc19zaG93X3F1ZXJ5IjoiIiwiaXNfaXBfY29uZGl0aW9uIjoiIiwiY3VyIjoiUUFSIiwiaXNfZGVhbF9hY3RpdmUiOiIxIn0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 1411.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 14 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: adult coloring book set
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=adult+coloring+book+set
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiYWR1bHQgY29sb3JpbmcgYm9vayBzZXQiLCJuX2lkIjoiIiwicCI6IjEiLCJiIjoiIiwidV9mIjoiIiwicF9yIjoiIiwic19ieSI6IiIsImlzX2JyYW5kX3VybCI6IiIsInNfaWQiOiI0IiwibGFuZyI6IiIsImQiOiJkIiwiZGMiOiIiLCJpc19sdXh1cnkiOiIiLCJkZXZpY2VfdHlwZSI6ImRlc2t0b3AiLCJ0ZXN0aW5nIjoiIiwic2hvd3VybCI6IiIsInRva2VuIjoiWVdSMWJIUmpiMnh2Y21sdVoySnZiMnR6WlhReWZHRXhZMlk0WWpNek5HVmhZekptTjJVek56bGxPVGczWVRnek1tSTRNRFEzTXpSaU0yRTNZams1Tm1SbE1UUmxORGxqWWpGbVltTmhOV015WVdVMlpEWjhNRGhsTTJFeU5UVXlOemd3TjJNNE56RmlPV1E1WlROak1UbGhabU5rTnpRMU1XTTVNMkk1TUROaVl6SmpObVpqT0RGaU5tTTJNVEJsWTJVek9UYzNPUT09IiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 48
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3761.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/G1ZFIMH7C-popyola-art-supplies-136-pack-colored-pencils-set-with-portable-case-3-color-sketch-book-coloring-book-sketchbook-and-sharpener-soft-core-oil
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvRzFaRklNSDdDLXBvcHlvbGEtYXJ0LXN1cHBsaWVzLTEzNi1wYWNrLWNvbG9yZWQtcGVuY2lscy1zZXQtd2l0aC1wb3J0YWJsZS1jYXNlLTMtY29sb3Itc2tldGNoLWJvb2stY29sb3JpbmctYm9vay1za2V0Y2hib29rLWFuZC1zaGFycGVuZXItc29mdC1jb3JlLW9pbCIsImlkIjoiRzFaRklNSDdDIiwic2t1IjoiQjBDR04zU0pDVyIsInZfc2t1IjoiIiwicF9za3UiOiJCMENHTjNTSkNXIiwiY19pZCI6IiIsInNuYW1lIjoiVVMiLCJzYm5hbWUiOiJ1c3N0b3JlIiwiaXNfYWpheCI6ZmFsc2UsInBpZCI6IjcyMjIxNTgyIiwic2lkIjoiNCIsImNhbl91cmwiOiJodHRwczovL3d3dy51YnV5LnFhL2VuL3Byb2R1Y3QvRzFaRklNSDdDLXBvcHlvbGEtYXJ0LXN1cHBsaWVzLTEzNi1wYWNrLWNvbG9yZWQtcGVuY2lscy1zZXQtd2l0aC1wb3J0YWJsZS1jYXNlLTMtY29sb3Itc2tldGNoLWJvb2stY29sb3JpbmctYm9vay1za2V0Y2hib29rLWFuZC1zaGFycGVuZXItc29mdC1jb3JlLW9pbCIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6Ilp6RjZabWx0YURkak1ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmRE5pWWpJMFlXVmxZVEJrTkRWa1lqWTFNelZrTlRnMFltUmpORGcyWVRVeVpHWXhabVk0WlRFMFl6SmxZVFUxTVRrNU5ETTNZekZsTldVd05EYzBNVGs9IiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 9308.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Iteration 14 | URL 'https://www.ubuy.qa/en/product/G1ZFIMH7C-popyola-art-supplies-136-pack-colored-pencils-set-with-portable-case-3-color-sketch-book-coloring-book-sketchbook-and-sharpener-soft-core-oil' → detail_product too slow: 9308.0s (threshold 7000s)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Detail_screenshot: /home/u-93/IdeaProjects/my_practice/screenshots/detail_adult_coloring_book_set_14_20251206091128.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ----- Iteration 15 / 15 -----
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Keyword: 1080p home theater projector
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Navigating to: https://www.ubuy.qa/en/search/?ref_p=ser_tp&q=1080p+home+theater+projector
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Searhed product URL: https://www.ubuy.qa/en/search_product?product_data=eyJkaXIiOiJ1c3N0b3JlIiwic3ViIjoidXMiLCJxIjoiMTA4MHAgaG9tZSB0aGVhdGVyIHByb2plY3RvciIsIm5faWQiOiIiLCJwIjoiMSIsImIiOiIiLCJ1X2YiOiIiLCJwX3IiOiIiLCJzX2J5IjoiIiwiaXNfYnJhbmRfdXJsIjoiIiwic19pZCI6IjQiLCJsYW5nIjoiIiwiZCI6ImQiLCJkYyI6IiIsImlzX2x1eHVyeSI6IiIsImRldmljZV90eXBlIjoiZGVza3RvcCIsInRlc3RpbmciOiIiLCJzaG93dXJsIjoiIiwidG9rZW4iOiJNVEE0TUhCb2IyMWxkR2hsWVhSbGNuQnliMnBsWTNSdmNqSjhZVEZqWmpoaU16TTBaV0ZqTW1ZM1pUTTNPV1U1T0RkaE9ETXlZamd3TkRjek5HSXpZVGRpT1RrMlpHVXhOR1UwT1dOaU1XWmlZMkUxWXpKaFpUWmtObnd6TldOaVkyWXhZek5tT1dVNE9EVXhOMlF4TkRsbE5UUTVZamN4Wm1ZMFlUTXlNakZsTUdZMFpESXdaVEJrWkRJM05tVTBOVFE1TXpGak16UXdabVJoIiwiY3VycmVudF91cmwiOiIiLCJyZWYiOiIiLCJjYXRfbmFtZSI6IiIsImRlYnVnX3NlYXJjaCI6dHJ1ZX0%3D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Number of products found: 16
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Response time taken for search: 3197.0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          **Starting Detail Page check
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Chosen URL for detail page check : https://www.ubuy.qa/en/product/QPJ9JUL60-epson-pro-ex9270-wireless-1080p-3lcd-projector-4-100-lumens-color-and-white-brightness-apple-airplay-miracast-stream-from-phone-and-laptop-2-hdmi
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product URL: https://www.ubuy.qa/en/detail_product?fetch_data=eyJjdXJfdXJsIjoiL3Byb2R1Y3QvUVBKOUpVTDYwLWVwc29uLXByby1leDkyNzAtd2lyZWxlc3MtMTA4MHAtM2xjZC1wcm9qZWN0b3ItNC0xMDAtbHVtZW5zLWNvbG9yLWFuZC13aGl0ZS1icmlnaHRuZXNzLWFwcGxlLWFpcnBsYXktbWlyYWNhc3Qtc3RyZWFtLWZyb20tcGhvbmUtYW5kLWxhcHRvcC0yLWhkbWkiLCJpZCI6IlFQSjlKVUw2MCIsInNrdSI6IkIwRkhURlREQ0giLCJ2X3NrdSI6IiIsInBfc2t1IjoiQjBGSFRGVERDSCIsImNfaWQiOiIiLCJzbmFtZSI6IlVTIiwic2JuYW1lIjoidXNzdG9yZSIsImlzX2FqYXgiOmZhbHNlLCJwaWQiOiIxNjcxODgyODciLCJzaWQiOiI0IiwiY2FuX3VybCI6Imh0dHBzOi8vd3d3LnVidXkucWEvZW4vcHJvZHVjdC9RUEo5SlVMNjAtZXBzb24tcHJvLWV4OTI3MC13aXJlbGVzcy0xMDgwcC0zbGNkLXByb2plY3Rvci00LTEwMC1sdW1lbnMtY29sb3ItYW5kLXdoaXRlLWJyaWdodG5lc3MtYXBwbGUtYWlycGxheS1taXJhY2FzdC1zdHJlYW0tZnJvbS1waG9uZS1hbmQtbGFwdG9wLTItaGRtaSIsImxuZyI6ImVuIiwiZGlyIjoiYWxsc3RvcmUiLCJmbiI6ImZldGNoIiwiZCI6ImQiLCJ0b2tlbiI6ImNYQnFPV3AxYkRZd01ueGhNV05tT0dJek16UmxZV015WmpkbE16YzVaVGs0TjJFNE16SmlPREEwTnpNMFlqTmhOMkk1T1Raa1pURTBaVFE1WTJJeFptSmpZVFZqTW1GbE5tUTJmRFkyTURjek56VTNZamcxTlRrMVpUY3lPRGt3TjJabU1UVTNOak0yWXpreVlUUmxOV0V6T0dVd01USXlZek13TjJOaVlqWmlNREU0WTJSbE5qazRNR0k9IiwibHYiOiJ2NCIsImN1c3RvbWVyX2lkIjoiIiwiY191X3Bfc19pZCI6IiIsImlzX29uZV9zZWFyY2giOiIiLCJpc19zaG93IjoiIiwic291cmNlIjoiIiwiaXNfc2hvd19xdWVyeSI6IiIsImlzX2lwX2NvbmRpdGlvbiI6IiIsImN1ciI6IlFBUiIsImlzX2RlYWxfYWN0aXZlIjoiMSJ9
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          detail_product Response Time: 9307.0s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Iteration 15 | URL 'https://www.ubuy.qa/en/product/QPJ9JUL60-epson-pro-ex9270-wireless-1080p-3lcd-projector-4-100-lumens-color-and-white-brightness-apple-airplay-miracast-stream-from-phone-and-laptop-2-hdmi' → detail_product too slow: 9307.0s (threshold 7000s)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Detail_screenshot: /home/u-93/IdeaProjects/my_practice/screenshots/detail_1080p_home_theater_projector_15_20251206091215.png
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Found the product in stock
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          ===== OOS Summary =====
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Total Products Checked: 15
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          Total Products OOS: 0
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          OOS Percentage: 0.00%
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          OOS Threshold: 70%
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:12:15 am</td>
+        <td>
+          PASS: OOS percentage is within acceptable limits
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Dec 6, 2025 09:01:23 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Dec 6, 2025 09:12:15 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>1</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>1</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>176</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"org.testng.internal.TestResult":0.216
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>User</td>
+<td>u-93</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>linux</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 1,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 0,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 176
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

@@ -1,5 +1,5 @@
-2025-12-06T03:42:15.395Z [main] INFO  testCases.TC001_Search_and_Detail_Speed ===== OOS Summary =====
-2025-12-06T03:42:15.397Z [main] INFO  testCases.TC001_Search_and_Detail_Speed Total Products Checked: 15
-2025-12-06T03:42:15.397Z [main] INFO  testCases.TC001_Search_and_Detail_Speed Total Products OOS: 0
-2025-12-06T03:42:15.397Z [main] INFO  testCases.TC001_Search_and_Detail_Speed OOS Percentage: 0.00%
-2025-12-06T03:42:15.397Z [main] INFO  testCases.TC001_Search_and_Detail_Speed OOS percentage is within acceptable limits
+2025-12-08T08:05:03.984Z [main] INFO  testCases.TC001_Search_and_Detail_Speed ===== OOS Summary =====
+2025-12-08T08:05:03.988Z [main] INFO  testCases.TC001_Search_and_Detail_Speed Total Products Checked: 2
+2025-12-08T08:05:03.988Z [main] INFO  testCases.TC001_Search_and_Detail_Speed Total Products OOS: 0
+2025-12-08T08:05:03.989Z [main] INFO  testCases.TC001_Search_and_Detail_Speed OOS Percentage: 0.00%
+2025-12-08T08:05:03.989Z [main] INFO  testCases.TC001_Search_and_Detail_Speed OOS percentage is within acceptable limits

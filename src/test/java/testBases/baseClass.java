@@ -61,18 +61,50 @@ public class baseClass {
         driver.close();
     }
 
+//    public String captureScreenshot(String tname) throws IOException {
+//
+//        String timestamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
+//        TakesScreenshot ts = (TakesScreenshot)driver;
+//        File sourceFile = ts.getScreenshotAs(OutputType.FILE);
+//
+//        String targetFilePath =System.getProperty("user.dir")+ "/reports/screenshots/" +tname + "_" + timestamp+".png";
+//        File targetFile = new File(targetFilePath);
+//
+//        FileUtils.copyFile(sourceFile,targetFile);
+//        return targetFilePath;
+//
+//    }
+
     public String captureScreenshot(String tname) throws IOException {
 
         String timestamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
-        TakesScreenshot ts = (TakesScreenshot)driver;
+        TakesScreenshot ts = (TakesScreenshot) driver;
         File sourceFile = ts.getScreenshotAs(OutputType.FILE);
 
-        String targetFilePath =System.getProperty("user.dir")+ "/screenshots/" +tname + "_" + timestamp+".png";
-        File targetFile = new File(targetFilePath);
+        // Base directory for reports
+        String reportsDir = System.getProperty("user.dir") + "/reports/";
+        String screenshotsDir = reportsDir + "screenshots/";
 
-        FileUtils.copyFile(sourceFile,targetFile);
-        return targetFilePath;
+        // Make sure screenshots folder exists
+        File screenshotsFolder = new File(screenshotsDir);
+        if (!screenshotsFolder.exists()) {
+            screenshotsFolder.mkdirs();
+        }
 
+        // File name only
+        String fileName = tname + "_" + timestamp + ".png";
+
+        // Full path on disk
+        File targetFile = new File(screenshotsDir + fileName);
+        FileUtils.copyFile(sourceFile, targetFile);
+
+        // IMPORTANT: return relative path from the report HTML
+        // Your HTML report is in /reports/, screenshots in /reports/screenshots/
+        return "screenshots/" + fileName;
+    }
+    public String captureScreenshotBase64() {
+        TakesScreenshot ts = (TakesScreenshot) driver;
+        return ts.getScreenshotAs(OutputType.BASE64);
     }
 
 

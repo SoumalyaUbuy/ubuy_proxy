@@ -337,6 +337,10 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
 
         List<Double> allSearchResponseTimes = new ArrayList<>();
         List<Double> allDetailResponseTimes = new ArrayList<>();
+        double minTimeSearch = Integer.MAX_VALUE;
+        double minTimeDetail = Integer.MAX_VALUE;
+        double maxTimeSearch = Integer.MIN_VALUE;
+        double maxTimeDetail = Integer.MIN_VALUE;
 
         // OOS counters
         int totalProductsOOS = 0;
@@ -352,7 +356,7 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
             String keyword = getRandomKeyword();
             String searchURL = urlEncode.buildURL(keyword);
 
-            Reporter.log("----- Iteration " + i + " / " + iteration + " -----", false);
+            //Reporter.log("----- Iteration " + i + " / " + iteration + " -----", false);
             Reporter.log("Keyword: " + keyword, false);
             Reporter.log("Navigating to: " + searchURL, false);
 
@@ -366,12 +370,18 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
             double respTime = searchResult.getResponseTimeMs();
             String body = searchResult.getResponseBody();
 
-            Reporter.log("Searhed product URL: " + searchedURL, false);
+            //Reporter.log("Searhed product URL: " + searchedURL, false);
             logger.info("Searhed product URL: " + searchedURL);
             Reporter.log("Number of products found: " + productCount, false);
             logger.info("Number of products found: " + productCount);
             Reporter.log("Response time taken for search: " + respTime, false);
             logger.info("Response time taken for search" + respTime);
+            if(respTime<minTimeSearch){
+                minTimeSearch=respTime;
+            }
+            if(respTime>maxTimeSearch){
+                maxTimeSearch = respTime;
+            }
 
             logger.info("The reponse body :: " + body);
 
@@ -386,8 +396,8 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
 
                 Reporter.log(fm, true);
                 failureMessages.add(fm);
-                String imgPath = captureScreenshot("search_" + keyword.replaceAll("\\s+", "_") + "_" + i);
-                Reporter.log("Search screenshot: " + imgPath, true);
+                //String imgPath = captureScreenshot("search_" + keyword.replaceAll("\\s+", "_") + "_" + i);
+                //Reporter.log("Search screenshot: " + imgPath, true);
             }
 
 
@@ -401,7 +411,7 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
                 softAssert.assertTrue(false, "Please verify... Either there is no products for current Keyword or very less products" + productCount);
                 Reporter.log("Please verify... Either there is no products for current Keyword or very less products: " + productCount);
                 String imgPath = captureScreenshot("product_quantity_" + keyword.replaceAll("\\s+", "_") + "_" + i);
-                Reporter.log("Search screenshot: " + imgPath, true);
+                //Reporter.log("Search screenshot: " + imgPath, true);
 
             }
 
@@ -432,8 +442,15 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
             double detail_resp_time = detailResult.getResponseTimeMs();
             String detaildURL = detailResult.getUrl();
 
-            Reporter.log("detail_product URL: " + detailResult.getUrl(), false);
-            Reporter.log("detail_product Response Time: " + detail_resp_time + "s", false);
+            //Reporter.log("detail_product URL: " + detailResult.getUrl(), false);
+            Reporter.log("detail_product Response Time: " + detail_resp_time + "ms", false);
+
+            if(detail_resp_time<minTimeDetail){
+                minTimeDetail=detail_resp_time;
+            }
+            if(detail_resp_time>maxTimeDetail){
+                maxTimeDetail = detail_resp_time;
+            }
 
             allDetailResponseTimes.add(detail_resp_time);
 
@@ -445,8 +462,8 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
                 String fm = "Iteration " + i + " | URL '" + productUrl + "' → detail_product too slow: " + detail_resp_time + "s (threshold " + detail_threshold_sec + "s)";
 
                 Reporter.log(fm, true);
-                String imgPath = captureScreenshot("detail_" + keyword.replaceAll("\\s+", "_") + "_" + i);
-                Reporter.log("Detail_screenshot: " + imgPath, true);
+                //String imgPath = captureScreenshot("detail_" + keyword.replaceAll("\\s+", "_") + "_" + i);
+                //Reporter.log("Detail_screenshot: " + imgPath, true);
                 failureMessages.add(fm);
             }
             detail_page dp = new detail_page(driver);
@@ -468,6 +485,9 @@ public class TC001_Search_and_Detail_Speed extends baseClass {
 
 
         }
+
+        Reporter.log("Minimum time taken for search : " + minTimeSearch + "ms || Maximum time taken for Search :" + maxTimeSearch+ " ms");
+        Reporter.log("Minimum time taken for detail : " + minTimeDetail + "ms || Maximum time taken for Detail :" + maxTimeDetail+ " ms");
 
         double OOSPercentage=0.0;
         OOSPercentage = (totalProductsOOS*100)/iteration;
